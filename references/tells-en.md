@@ -64,6 +64,8 @@
 5. **PR body ที่เล่า diff เป็น bullet** ("Added X. Updated Y. Refactored Z.")
    diff บอกเองได้ว่าแก้อะไร body ต้องบอกว่า**ทำไม** และ**ทำไมถึงไม่เลือกอีกทาง**
 6. **เปิดด้วย "This PR …" / "In this change, we …"** — เริ่มที่ปัญหาหรือที่พฤติกรรมใหม่เลย
+7. **"It's not just X — it's Y" ที่ Y เป็นคำโฆษณา** ไม่มีข้อเท็จจริงให้ตรวจ — ตัดทั้งประโยค
+   (`borrowed` · คู่ขนานกับ TH-PR-01 ฝั่งไทย · "not X, but Y" ที่แยกสาเหตุจริงยังอยู่ใต้ EN-FP)
 
 ## E. Hedging
 
@@ -74,11 +76,14 @@
 
 ถ้าไม่แน่ใจจริง ๆ ให้บอกว่าไม่แน่ใจตรง ๆ และบอกว่าจะรู้ได้ยังไง อย่าโรย hedge ไปทั่ว
 
-## F. เปิดแบบประจบ
+## F. เปิดแบบประจบ และปิดแบบแชต
 
 > EN-06 · hard · borrowed
 
 `Great question!` · `Absolutely!` · `You're right to be concerned about …` — ตัดทั้งประโยค
+
+ท้ายเอกสารก็เช่นกัน: `Let me know if you have any questions!` · `I hope this helps` ·
+`Feel free to reach out` เป็นคำลาของแชต ไม่ใช่เนื้อของ docs หรือ PR — ตัดทั้งประโยค
 
 ---
 
