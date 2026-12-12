@@ -34,6 +34,8 @@ if meta.get("name") != "klao":
     fail("SKILL.md: name ต้องเป็น klao")
 
 description = meta.get("description", "")
+if description.strip()[:1] in (">", "|"):
+    fail("SKILL.md: description ต้องอยู่บรรทัดเดียว ตัวตรวจนี้นับความยาวแบบหลายบรรทัดไม่ได้")
 if len(description) > DESCRIPTION_MAX:
     fail(f"SKILL.md: description ยาว {len(description)} อักขระ เกิน {DESCRIPTION_MAX}")
 
@@ -53,7 +55,9 @@ if plugin.exists():
         fail("มี plugin.json แต่ไม่มี marketplace.json")
 
 # ไฟล์ที่ SKILL.md ชี้ไปต้องมีอยู่ (repos.local.md เป็นไฟล์ส่วนตัว ไม่อยู่ใน repo)
-for ref in sorted(set(re.findall(r"`((?:references|tools|data|docs)/[\w./-]+)`", skill))):
+refs = set(re.findall(r"`((?:references|tools|data|docs)/[\w./-]+)`", skill))
+refs |= set(re.findall(r"\]\(((?:references|tools|data|docs)/[\w./-]+)(?:#[^)]*)?\)", skill))
+for ref in sorted(refs):
     if ref.endswith("repos.local.md"):
         continue
     if not (ROOT / ref).exists():
