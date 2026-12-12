@@ -1,0 +1,14 @@
+{
+  "name": "klao",
+  "description": "เกลาข้อความไทยและอังกฤษให้อ่านเหมือนคนเขียน โดยไม่เปลี่ยนความหมายและไม่แตะ logic",
+  "version": "1.3.0",
+  "author": {
+    "name": "SeedGrit",
+    "url": "https://github.com/SeedGrit"
+  },
+  "homepage": "https://github.com/SeedGrit/klao",
+  "repository": "https://github.com/SeedGrit/klao",
+  "license": "MIT",
+  "keywords": ["thai", "writing", "copy-editing", "ui-strings", "klon"],
+  "skills": ["./"]
+}
