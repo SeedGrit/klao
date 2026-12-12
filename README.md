@@ -31,16 +31,6 @@ npx skills add SeedGrit/klao --global --agent claude-code
 npx skills update klao --global
 ```
 
-**ติดตั้งเป็น plugin ของ Claude Code** ได้อัปเดตผ่านระบบ plugin และเรียกด้วย `/klao:klao`
-
-```
-/plugin marketplace add SeedGrit/klao
-/plugin install klao@klao
-```
-
-Claude Code 2.1.275 ขึ้นไปใช้บรรทัดเดียวได้: `/plugin install klao --marketplace SeedGrit/klao`
-อัปเดตด้วย `claude plugin update klao@klao`
-
 **ติดตั้งด้วย git** ถ้าไม่อยากใช้ npx
 
 ```sh
